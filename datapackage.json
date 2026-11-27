@@ -1,0 +1,1480 @@
+{
+  "profile": "tabular-data-package",
+  "name": "saas-launch-datasets-2026",
+  "title": "SaaS Launch Survival, Directory Authority (DR3 vs DR4), and Cloud TCO Open Datasets (2026)",
+  "description": "First-party open research datasets covering 1,889 indie SaaS launches (survival, HTTP/DNS failure forensics, TLD and DR cohorts), 1,667 SaaS directories with Ahrefs DR3 vs DR4 scores, a 2,801-domain directory health audit (2,405 active, 217 dead, 179 zombie), 16 cloud-vs-self-hosting TCO scenarios, and 2026 founder community and launch platform benchmarks.",
+  "version": "1.0.0",
+  "created": "2026-11-27",
+  "homepage": "https://saascity.io/best-saas-directories",
+  "keywords": [
+    "saas",
+    "startups",
+    "startup-mortality",
+    "open-data",
+    "seo",
+    "domain-rating",
+    "ahrefs-dr4",
+    "web-directories",
+    "cloud-tco",
+    "self-hosting",
+    "indie-hackers"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "SaaSCity Research",
+      "role": "author",
+      "path": "https://saascity.io"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SaaSCity",
+      "path": "https://saascity.io"
+    },
+    {
+      "title": "Best SaaS Directories (DR3 vs DR4 Audit)",
+      "path": "https://saascity.io/best-saas-directories"
+    },
+    {
+      "title": "2026 Indie SaaS Mortality Study",
+      "path": "https://saascity.io/blog/saas-launch-survival-study-top-1-percent-vs-dead-startups"
+    },
+    {
+      "title": "Migrating from Vercel and Supabase to Self-Hosting TCO Study",
+      "path": "https://saascity.io/blog/migrating-from-vercel-supabase-to-self-hosting"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "ai-directories-dr4-2026",
+      "path": "data/ai-directories-dr4-2026.csv",
+      "title": "AI Tool Directories Ahrefs DR3 vs DR4 Dataset (2026)",
+      "description": "371 AI product and tool directories with Ahrefs DR3, DR4, delta, link type, pricing, and submission URLs (checked 2026-11-26).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 37551,
+      "hash": "sha256:092229d2625972656eb220ee250e7ad55bccb2e8184a8e3108ba0e353f8e8382",
+      "rows": 371,
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "submit_url",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "link_type",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "betalist-alternatives-2026",
+      "path": "data/betalist-alternatives-2026.csv",
+      "title": "BetaList Alternatives Link & Pricing Audit (2026)",
+      "description": "13 BetaList-adjacent startup launch platforms compared on DR3/DR4, free vs paid pricing, HTML link rel attributes, indexing, canonicals, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7645,
+      "hash": "sha256:57d89e5d0b2b2f6ebbce3c0c5d90e5b5e5ff126dbe9c3d1a25407fdb4dbcf58c",
+      "rows": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "directory-submission-services-2026",
+      "path": "data/directory-submission-services-2026.csv",
+      "title": "Directory Submission Services Pricing & Policy Benchmark (2026)",
+      "description": "18 commercial directory submission services compared on package pricing, per-submission cost, effective cost per live link, delivery window, account ownership, and refund terms (checked 2026-11-24).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 11229,
+      "hash": "sha256:20fc40d54a2b17b7ab99dce7b3303e5e60ba74f0dd30177a3e705cad778b3e84",
+      "rows": 18,
+      "schema": {
+        "fields": [
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "packages",
+            "type": "string"
+          },
+          {
+            "name": "price_range",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "directories",
+            "type": "string"
+          },
+          {
+            "name": "per_submission",
+            "type": "string"
+          },
+          {
+            "name": "effective_per_live",
+            "type": "string"
+          },
+          {
+            "name": "effective_model_tier",
+            "type": "string"
+          },
+          {
+            "name": "delivery",
+            "type": "string"
+          },
+          {
+            "name": "accounts_tier",
+            "type": "string"
+          },
+          {
+            "name": "accounts_detail",
+            "type": "string"
+          },
+          {
+            "name": "live_policy",
+            "type": "string"
+          },
+          {
+            "name": "dr_promise",
+            "type": "string"
+          },
+          {
+            "name": "refund_summary",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "fazier-alternatives-2026",
+      "path": "data/fazier-alternatives-2026.csv",
+      "title": "Fazier Alternatives Link & Pricing Audit (2026)",
+      "description": "15 Fazier-adjacent launch platforms compared on DR3/DR4, pricing, HTML link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10049,
+      "hash": "sha256:46633b30cdc898ea489b480dafeaee67e5dfdbdf32aebef8a9346838a7673dca",
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "free-dofollow-directories-dr4-2026",
+      "path": "data/free-dofollow-directories-dr4-2026.csv",
+      "title": "Free Dofollow Directories Ahrefs DR3 vs DR4 Dataset (2026)",
+      "description": "414 free-tier dofollow submission directories with Ahrefs DR3, DR4, delta, category, and submission URLs (checked 2026-11-26).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 45089,
+      "hash": "sha256:3caef94fac477554cb9ae1d6d2a2ff79fb8f3d6c1dbef42381b2dd2909bc7f03",
+      "rows": 414,
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "submit_url",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "link_type",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "futurepedia-alternatives-2026",
+      "path": "data/futurepedia-alternatives-2026.csv",
+      "title": "Futurepedia Alternatives Link & Pricing Audit (2026)",
+      "description": "15 AI directory platforms compared on DR3/DR4, free/paid submission status, link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7342,
+      "hash": "sha256:4817aa42919ec3718937d51db15d376ea7c9603a870407dd338db9359683406d",
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "indie-hacker-communities-2026",
+      "path": "data/indie-hacker-communities-2026.csv",
+      "title": "Indie Hacker & Bootstrapped Founder Communities (2026)",
+      "description": "47 founder communities, forums, and Slack/Discord groups with pricing, annual cost estimates, promotion rules, Ahrefs DR3/DR4 scores, and link type (checked 2026-11-24).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7447,
+      "hash": "sha256:f86814d7cf44dd853a4499015993e947862f1eb1125e3e8ed98c756599120020",
+      "rows": 47,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "format",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "annual_cost_usd_est",
+            "type": "integer"
+          },
+          {
+            "name": "status_2026_11_24",
+            "type": "string"
+          },
+          {
+            "name": "promo_rule",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "link_type",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "indie-hacker-subreddits-2026",
+      "path": "data/indie-hacker-subreddits-2026.csv",
+      "title": "Indie SaaS & Startup Subreddits Benchmark (2026)",
+      "description": "41 startup and indie-maker subreddits with weekly visitor counts, weekly contributions, engagement rate per 1k visitors, karma gates, and self-promotion rules (checked 2026-11-24).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7786,
+      "hash": "sha256:7ffd1f53f9c6dd2012a28ec0a55e95629b821c9789154d424ba3d783a3b450a3",
+      "rows": 41,
+      "schema": {
+        "fields": [
+          {
+            "name": "subreddit",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "weekly_visitors",
+            "type": "integer"
+          },
+          {
+            "name": "weekly_contributions",
+            "type": "integer"
+          },
+          {
+            "name": "contributions_per_1k_visitors",
+            "type": "number"
+          },
+          {
+            "name": "created",
+            "type": "string"
+          },
+          {
+            "name": "promo_posture",
+            "type": "string"
+          },
+          {
+            "name": "min_comment_karma",
+            "type": "string"
+          },
+          {
+            "name": "allowed_promo_days",
+            "type": "string"
+          },
+          {
+            "name": "link_placement",
+            "type": "string"
+          },
+          {
+            "name": "sidebar_promo_rules",
+            "type": "string"
+          },
+          {
+            "name": "stats_checked_on",
+            "type": "date"
+          },
+          {
+            "name": "mod_rules_checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "indie-saas-mortality-2026",
+      "path": "data/indie-saas-mortality-2026.csv",
+      "title": "Indie SaaS Launch Mortality & Survival Dataset (2026)",
+      "description": "Anonymized survival, HTTP/DNS failure forensics, hosting platform hints, TLD cohorts, and Domain Rating trajectories across 1,889 indie SaaS launches from January to November 2026 (live HTTP recheck on 2026-11-25).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 186926,
+      "hash": "sha256:24f1185ab3f25f78c13c2fd00fe8acafffe95d6f721d03dbe3d0a9eba0f367d3",
+      "rows": 1889,
+      "schema": {
+        "fields": [
+          {
+            "name": "row_id",
+            "type": "string"
+          },
+          {
+            "name": "cohort_month",
+            "type": "string"
+          },
+          {
+            "name": "is_live_cohort",
+            "type": "boolean"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "type": "string"
+          },
+          {
+            "name": "tier_group",
+            "type": "string"
+          },
+          {
+            "name": "tld_group",
+            "type": "string"
+          },
+          {
+            "name": "is_platform_subdomain",
+            "type": "boolean"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "death_code",
+            "type": "string"
+          },
+          {
+            "name": "http_status",
+            "type": "integer"
+          },
+          {
+            "name": "hosting_platform_hint",
+            "type": "string"
+          },
+          {
+            "name": "live_recheck_2026_11_25",
+            "type": "string"
+          },
+          {
+            "name": "died_before_launch_week",
+            "type": "boolean"
+          },
+          {
+            "name": "days_to_archive",
+            "type": "number"
+          },
+          {
+            "name": "dr_start",
+            "type": "integer"
+          },
+          {
+            "name": "dr_peak",
+            "type": "integer"
+          },
+          {
+            "name": "dr_latest",
+            "type": "integer"
+          },
+          {
+            "name": "maker_words",
+            "type": "integer"
+          },
+          {
+            "name": "has_screenshots",
+            "type": "boolean"
+          },
+          {
+            "name": "unique_visitors",
+            "type": "integer"
+          },
+          {
+            "name": "referral_clicks",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "peerlist-alternatives-2026",
+      "path": "data/peerlist-alternatives-2026.csv",
+      "title": "Peerlist Launchpad Alternatives Link & Pricing Audit (2026)",
+      "description": "13 developer and maker launch platforms compared on DR3/DR4, pricing, link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8208,
+      "hash": "sha256:d7c9fc8a75501ac7c685a527c4003ae3a62a07fcb0c7b7f4c72dcf494d5fce0c",
+      "rows": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "saas-directories-dr4-2026",
+      "path": "data/saas-directories-dr4-2026.csv",
+      "title": "SaaS Directories Ahrefs DR3 vs DR4 Dataset (2026)",
+      "description": "1,667 SaaS and startup submission directories comparing legacy Ahrefs DR3 and Ahrefs DR4 scores, deltas, link attributes, pricing tiers, and badge requirements (checked 2026-11-26).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 184516,
+      "hash": "sha256:a5388927aa1af412d564bf288869d3914257a51a5f5e72aebbc179fefb8f7d19",
+      "rows": 1667,
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "submit_url",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "link_type",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "saashub-alternatives-2026",
+      "path": "data/saashub-alternatives-2026.csv",
+      "title": "SaaSHub Alternatives Link & Pricing Audit (2026)",
+      "description": "14 software comparison and SaaS directories compared on DR3/DR4, pricing, link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7669,
+      "hash": "sha256:dfb3b8fca4066c3deff9401ab677396c2e4dac52eeb537bb026dcbdbdfb99728",
+      "rows": 14,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "seo-directories-dr4-2026",
+      "path": "data/seo-directories-dr4-2026.csv",
+      "title": "Dofollow SEO Directories Ahrefs DR3 vs DR4 Dataset (2026)",
+      "description": "760 dofollow directories filtered from the 2026 directory audit with Ahrefs DR3, DR4, delta, pricing, and badge-exchange columns (checked 2026-11-26).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 82603,
+      "hash": "sha256:4cafd2753c288fd4d1a30406531cc1b69ab83773502fdf50de2f3dbd0aa4e05a",
+      "rows": 760,
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "submit_url",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "link_type",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "sourceforge-alternatives-2026",
+      "path": "data/sourceforge-alternatives-2026.csv",
+      "title": "SourceForge Alternatives Directory & Forge Audit (2026)",
+      "description": "17 software forges and B2B software directories compared on DR3/DR4, binary hosting, pricing, link rel attributes, and competitor ad placement (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 5246,
+      "hash": "sha256:dca234f4d1a59179b3467a65fb2b6c1f0cf7f6cdeabeb520792b949ac53b322d",
+      "rows": 17,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "job_category",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "string"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "string"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "string"
+          },
+          {
+            "name": "cost",
+            "type": "string"
+          },
+          {
+            "name": "binary_hosting",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "robots_txt_blocks_link",
+            "type": "string"
+          },
+          {
+            "name": "competitor_ads_on_free",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "theresanaiforthat-alternatives-2026",
+      "path": "data/theresanaiforthat-alternatives-2026.csv",
+      "title": "There's An AI For That Alternatives Audit (2026)",
+      "description": "16 AI tool launch directories compared on DR3/DR4, pricing, HTML link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8693,
+      "hash": "sha256:a873a4491969e254c0b14f1a08ffef9a052a9e34261b70f0b8048afc94dde22e",
+      "rows": 16,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "uneed-alternatives-2026",
+      "path": "data/uneed-alternatives-2026.csv",
+      "title": "Uneed Alternatives Link & Pricing Audit (2026)",
+      "description": "13 indie launch directories compared on DR3/DR4, free queue vs paid fast-track pricing, link rel attributes, indexing, and review times (checked 2026-11-27).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8262,
+      "hash": "sha256:2b8293c7ab1db64a68a4aa402d20dbafa6b119eff054242672b20063bb73d39a",
+      "rows": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "dr3",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_preview",
+            "type": "integer"
+          },
+          {
+            "name": "dr4_delta",
+            "type": "integer"
+          },
+          {
+            "name": "free_listing",
+            "type": "string"
+          },
+          {
+            "name": "cheapest_paid",
+            "type": "string"
+          },
+          {
+            "name": "free_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "paid_link_rel",
+            "type": "string"
+          },
+          {
+            "name": "redirect_or_robots_block",
+            "type": "string"
+          },
+          {
+            "name": "index_rule",
+            "type": "string"
+          },
+          {
+            "name": "canonical_behavior",
+            "type": "string"
+          },
+          {
+            "name": "review_time",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "vercel-supabase-self-hosting-tco-2026",
+      "path": "data/vercel-supabase-self-hosting-tco-2026.csv",
+      "title": "Vercel + Supabase Managed vs Self-Hosted TCO Model (2026)",
+      "description": "16 cost scenarios across 4 traffic tiers (1k to 500k MAU) and 4 architectures comparing raw cloud infrastructure bills and fully loaded monthly/annual TCO including engineering ops time at $125/hr (checked 2026-11-25).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 12663,
+      "hash": "sha256:f1826cc6a8ec5f61d273981403cfd12ae39c7b8fa6d30cf0fe998c61fac46b1d",
+      "rows": 16,
+      "schema": {
+        "fields": [
+          {
+            "name": "tier",
+            "type": "string"
+          },
+          {
+            "name": "architecture",
+            "type": "string"
+          },
+          {
+            "name": "team_seats",
+            "type": "integer"
+          },
+          {
+            "name": "monthly_visits",
+            "type": "integer"
+          },
+          {
+            "name": "mau",
+            "type": "integer"
+          },
+          {
+            "name": "monthly_egress_gb",
+            "type": "integer"
+          },
+          {
+            "name": "db_size_gb",
+            "type": "number"
+          },
+          {
+            "name": "compute_spec_and_pricing_breakdown",
+            "type": "string"
+          },
+          {
+            "name": "infra_cost_usd_mo",
+            "type": "number"
+          },
+          {
+            "name": "est_ops_hours_mo",
+            "type": "number"
+          },
+          {
+            "name": "labor_cost_usd_mo_at_125hr",
+            "type": "number"
+          },
+          {
+            "name": "fully_loaded_tco_usd_mo",
+            "type": "number"
+          },
+          {
+            "name": "annual_raw_infra_usd",
+            "type": "number"
+          },
+          {
+            "name": "annual_fully_loaded_tco_usd",
+            "type": "number"
+          },
+          {
+            "name": "pitr_included",
+            "type": "string"
+          },
+          {
+            "name": "soc2_inherited",
+            "type": "string"
+          },
+          {
+            "name": "primary_bill_shock_exposure",
+            "type": "string"
+          },
+          {
+            "name": "primary_bottleneck",
+            "type": "string"
+          },
+          {
+            "name": "source_type",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "directory-superlist-active-2026",
+      "path": "data/directory-superlist-active-2026.csv",
+      "title": "Active Startup & SaaS Directory Superlist (2026)",
+      "description": "2,405 active web directories, marketplaces, and listing sites with domain, submission URL, Domain Rating, link type, pricing tier, category, and badge-exchange flag.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 181579,
+      "hash": "sha256:fda6d4a7bc5d66da1dd7ea8c44ef1e6de62dafeb5b47b82227bc7930e37f8d7b",
+      "rows": 2405,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "dr",
+            "type": "integer"
+          },
+          {
+            "name": "backlink",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "directory-superlist-dead-2026",
+      "path": "data/directory-superlist-dead-2026.csv",
+      "title": "Dead Startup & SaaS Directories Audit (2026)",
+      "description": "217 defunct, parked, or HTTP 404/NXDOMAIN directories previously circulated in public launch lists, with HTTP status and failure verdict.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 18916,
+      "hash": "sha256:ad7e22b4e763fc6ad3be70746c35d5673c5842093599128d0bf57e9e245740f9",
+      "rows": 217,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "dr",
+            "type": "integer"
+          },
+          {
+            "name": "backlink",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "verdict",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "directory-superlist-zombie-2026",
+      "path": "data/directory-superlist-zombie-2026.csv",
+      "title": "Zombie Startup & SaaS Directories Audit (2026)",
+      "description": "179 degraded, TLS-broken, or HTTP 5xx directories encountered during live link-health auditing, with status code and verdict.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 17877,
+      "hash": "sha256:a7630f97126f45a7053be4297cb56adff39ffe598ee256a4e181a2cacecae8e1",
+      "rows": 179,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "dr",
+            "type": "integer"
+          },
+          {
+            "name": "backlink",
+            "type": "string"
+          },
+          {
+            "name": "pricing",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "badge_exchange",
+            "type": "string"
+          },
+          {
+            "name": "verdict",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "integer"
+          }
+        ]
+      }
+    }
+  ]
+}

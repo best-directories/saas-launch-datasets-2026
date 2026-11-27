@@ -1,0 +1,415 @@
+rank,name,domain,submit_url,category,dr3,dr4,dr4_delta,link_type,pricing,badge_exchange,checked_on
+1,Google Business Profile,google.com,https://google.com/business,General Directory,100,98,-2,dofollow,free,no,2026-11-26
+2,Better Business Bureau,bbb.org,https://www.bbb.org/get-listed,General Directory,93,93,0,dofollow,free,no,2026-11-26
+3,Gartner,gartner.com,https://gartner.com/reviews/home,Software Reviews,92,92,0,dofollow,free,no,2026-11-26
+4,Proven Expert,provenexpert.com,https://www.provenexpert.com,General Directory,91,92,1,dofollow,free,no,2026-11-26
+5,YellowPages,yellowpages.com,https://yellowpages.com,General Directory,90,91,1,dofollow,free,no,2026-11-26
+6,DEV Community,dev.to,https://dev.to,Community,91,90,-1,dofollow,free,no,2026-11-26
+7,Angellist,angel.co,https://angel.co,Tech / Startups,87,90,3,dofollow,free,no,2026-11-26
+8,Manta,manta.com,https://www.manta.com,General Directory,86,87,1,dofollow,free,no,2026-11-26
+9,n8n Integrations,n8n.io,https://n8n.io/integrations,Marketplace,90,86,-4,dofollow,free,no,2026-11-26
+10,CodeProject,codeproject.com,https://www.codeproject.com,Community,83,85,2,dofollow,free,no,2026-11-26
+11,Softpedia,softpedia.com,https://www.softpedia.com/user/submit.shtml,Software Discovery,86,84,-2,dofollow,free,no,2026-11-26
+12,Pitchbook,pitchbook.com,https://pitchbook.com,General Directory,84,84,0,dofollow,free,no,2026-11-26
+13,Tech in Asia,techinasia.com,https://www.techinasia.com/companies/create,Tech / Startups,83,84,1,dofollow,free,no,2026-11-26
+14,Brownbook,brownbook.net,https://brownbook.net,General Directory,80,82,2,dofollow,free,no,2026-11-26
+15,Stackshare,stackshare.io,https://stackshare.io,Developer Tools,78,80,2,dofollow,free,no,2026-11-26
+16,OECD AI,oecd.ai,https://oecd.ai/en/catalogue/tools/submit,AI Tools,83,79,-4,dofollow,free,no,2026-11-26
+17,EZLocal,ezlocal.com,https://ezlocal.com,General Directory,80,79,-1,dofollow,free,no,2026-11-26
+18,Gust,gust.com,https://gust.com,Tech / Startups,75,79,4,dofollow,free,no,2026-11-26
+19,Hackaday,hackaday.io,https://hackaday.io,Community,80,78,-2,dofollow,free,no,2026-11-26
+20,EU-Startups,eu-startups.com,https://www.eu-startups.com/directory,Tech / Startups,79,78,-1,dofollow,free,no,2026-11-26
+21,Show Me Local,showmelocal.com,https://showmelocal.com,General Directory,78,78,0,dofollow,free,yes,2026-11-26
+22,findstack,findstack.com,https://findstack.com,Software Reviews,77,78,1,dofollow,free,no,2026-11-26
+23,Active Search Results,activesearchresults.com,https://activesearchresults.com,General Directory,73,78,5,dofollow,free,no,2026-11-26
+24,TechBehemoths,techbehemoths.com,https://techbehemoths.com/companies/get-listed,General Directory,79,77,-2,dofollow,free,no,2026-11-26
+25,SaaSHub,saashub.com,https://saashub.com,Software Discovery,81,76,-5,dofollow,free,no,2026-11-26
+26,Tracxn,tracxn.com,https://tracxn.com,Tech / Startups,79,76,-3,dofollow,free,no,2026-11-26
+27,All Top,alltop.com,https://alltop.com,General Directory,74,75,1,dofollow,free,no,2026-11-26
+28,Viesearch,viesearch.com,https://viesearch.com,General Directory,73,75,2,dofollow,free,no,2026-11-26
+29,Cybo,cybo.com,https://cybo.com,General Directory,75,74,-1,dofollow,free,no,2026-11-26
+30,Tiny Startups,tinystartups.com,https://tinystartups.com,Community,71,74,3,dofollow,free,no,2026-11-26
+31,All my faves,allmyfaves.com,https://allmyfaves.com,General Directory,70,74,4,dofollow,free,no,2026-11-26
+32,Startup Fame,startupfa.me,https://startupfa.me,Launchpad,84,73,-11,dofollow,free,yes,2026-11-26
+33,SelectHub,selecthub.com,https://selecthub.com,Software Reviews,74,73,-1,dofollow,free,no,2026-11-26
+34,ToolPilot.ai,toolpilot.ai,https://toolpilot.ai,AI Tools,80,72,-8,dofollow,free,yes,2026-11-26
+35,Acquire.com,acquire.com,https://acquire.com,Marketplace,73,72,-1,dofollow,free,no,2026-11-26
+36,Comparecamp,comparecamp.com,https://comparecamp.com,Software Reviews,72,72,0,dofollow,free,no,2026-11-26
+37,AI Tool Trek,aitooltrek.com,https://aitooltrek.com,AI Tools,65,72,7,dofollow,free,no,2026-11-26
+38,Navs Site,navs.site,https://navs.site,General Directory,65,72,7,dofollow,free,no,2026-11-26
+39,Thing Testing,thingtesting.com,https://thingtesting.com/submit-brand,General Directory,69,71,2,dofollow,free,no,2026-11-26
+40,Fazier,fazier.com,https://fazier.com,Launchpad,85,70,-15,dofollow,free,yes,2026-11-26
+41,Sidebar,sidebar.io,https://sidebar.io,Design Tools,71,70,-1,dofollow,free,no,2026-11-26
+42,Web Designer News,webdesignernews.com,https://webdesignernews.com,Design Tools,59,70,11,dofollow,free,no,2026-11-26
+43,AI With Me,aiwith.me,https://aiwith.me,AI Tools,57,70,13,dofollow,free,no,2026-11-26
+44,See What New AI,seewhatnewai.com,https://www.seewhatnewai.com,AI Tools,63,69,6,dofollow,free,no,2026-11-26
+45,StartupBlink,startupblink.com,https://www.startupblink.com,Tech / Startups,74,68,-6,dofollow,free,no,2026-11-26
+46,Webguru Awards,webguruawards.com,https://www.webguruawards.com/site-submit,Design Tools,65,68,3,dofollow,free,no,2026-11-26
+47,PeerPush,peerpush.com,https://peerpush.com/submit,Software Discovery,79,67,-12,dofollow,free,no,2026-11-26
+48,Startupxplore,startupxplore.com,https://startupxplore.com/en/startups,Tech / Startups,69,67,-2,dofollow,free,no,2026-11-26
+49,Serchen,serchen.com,https://serchen.com,Software Discovery,68,67,-1,dofollow,free,no,2026-11-26
+50,Spot SaaS,spotsaas.com,https://spotsaas.com,Software Reviews,66,67,1,dofollow,free,no,2026-11-26
+51,ToolsFine,toolsfine.com,https://toolsfine.com,AI Tools,63,66,3,dofollow,free,no,2026-11-26
+52,Unmatched Style,unmatchedstyle.com,https://unmatchedstyle.com/submit,Design Tools,62,66,4,dofollow,free,no,2026-11-26
+53,B2B Stack,b2bstack.com.br,https://b2bstack.com.br,Software Reviews,61,66,5,dofollow,free,no,2026-11-26
+54,SubmissionWebDirectory,submissionwebdirectory.com,https://submissionwebdirectory.com,General Directory,61,65,4,dofollow,free,no,2026-11-26
+55,LaunchToday,launchtoday.co,https://launchtoday.co,Launchpad,39,65,26,dofollow,free,no,2026-11-26
+56,Web Design Inspiration,webdesign-inspiration.com,https://webdesign-inspiration.com,Design Tools,68,64,-4,dofollow,free,no,2026-11-26
+57,Ramen.Tools,ramen.tools,https://ramen.tools,Community,46,64,18,dofollow,free,no,2026-11-26
+58,AI Best Top,aibesttop.com,https://www.aibesttop.com,AI Tools,61,63,2,dofollow,free,no,2026-11-26
+59,Ecomm Design,ecomm.design,https://ecomm.design/submit,Design Tools,71,62,-9,dofollow,free,no,2026-11-26
+60,Layers.to,layers.to,https://layers.to,Design Tools,70,62,-8,dofollow,free,no,2026-11-26
+61,Tool Finder,toolfinder.co,https://toolfinder.co,SaaS Tools,58,62,4,dofollow,free,no,2026-11-26
+62,Gpts Hunter,gptshunter.com,https://gptshunter.com,AI Tools,54,61,7,dofollow,free,no,2026-11-26
+63,Iuu,iuu.ai,https://iuu.ai/submit,AI Tools,50,61,11,dofollow,free,no,2026-11-26
+64,Site Promotion Directory,sitepromotiondirectory.com,https://sitepromotiondirectory.com,General Directory,43,61,18,dofollow,free,no,2026-11-26
+65,Siteswebdirectory,siteswebdirectory.com,https://siteswebdirectory.com,General Directory,60,60,0,dofollow,free,no,2026-11-26
+66,Nocode.tech,nocode.tech,https://www.nocode.tech,Developer Tools,65,59,-6,dofollow,free,no,2026-11-26
+67,Godly,godly.website,https://godly.website/info,Design Tools,64,59,-5,dofollow,free,no,2026-11-26
+68,All top startups,alltopstartups.com,http://alltopstartups.com/submit-startup,Tech / Startups,59,59,0,dofollow,free,no,2026-11-26
+69,Curated,curated.design,https://curated.design,Design Tools,52,59,7,dofollow,free,no,2026-11-26
+70,Highrankdirectory,highrankdirectory.com,https://highrankdirectory.com,General Directory,49,59,10,dofollow,free,no,2026-11-26
+71,Freebie Supply,freebiesupply.com,https://freebiesupply.com,Design Tools,72,58,-14,dofollow,free,no,2026-11-26
+72,Aitoolnet,aitoolnet.com,https://aitoolnet.com,AI Tools,57,58,1,dofollow,free,no,2026-11-26
+73,Flat Ui,flatui.com,https://flatui.com/submit-flat-ui-designs,Design Tools,34,58,24,dofollow,free,no,2026-11-26
+74,Lib Hunt,libhunt.com,https://www.libhunt.com/repo/submit,Open Source,66,57,-9,dofollow,free,no,2026-11-26
+75,Findly.tools,findly.tools,https://findly.tools,Software Discovery,82,56,-26,dofollow,free,yes,2026-11-26
+76,Directory Web Promotion,promotebusinessdirectory.com,https://www.promotebusinessdirectory.com,General Directory,59,56,-3,dofollow,free,no,2026-11-26
+77,Made With Vuejs,madewithvuejs.com,https://madewithvuejs.com/submit,Developer Tools,61,55,-6,dofollow,free,no,2026-11-26
+78,BAI,bai.tools,https://bai.tools/submit-ai-tools,AI Tools,46,55,9,dofollow,free,no,2026-11-26
+79,Stacker News,stacker.news,https://stacker.news,Community,66,54,-12,dofollow,free,no,2026-11-26
+80,Tech directory,techdirectory.io,http://techdirectory.io/get-listed,General Directory,61,54,-7,dofollow,free,no,2026-11-26
+81,Projecthunt,projecthunt.me,https://projecthunt.me,Launchpad,45,54,9,dofollow,free,no,2026-11-26
+82,BizMaker,bizmaker.org,https://www.bizmaker.org,General Directory,54,53,-1,dofollow,free,no,2026-11-26
+83,Cipinet,cipinet.com,https://www.cipinet.com/submit.php,General Directory,39,53,14,dofollow,free,no,2026-11-26
+84,DirJournal,dirjournal.com,https://dirjournal.com,General Directory,55,51,-4,dofollow,free,no,2026-11-26
+85,GPTStore,gptstore.ai,https://gptstore.ai,AI Tools,53,51,-2,dofollow,free,no,2026-11-26
+86,AIAI.Tools,aiai.tools,https://aiai.tools/submit-ai-tool,AI Tools,45,51,6,dofollow,free,no,2026-11-26
+87,Letter List,letterlist.com,https://letterlist.com/submit,General Directory,39,51,12,dofollow,free,no,2026-11-26
+88,Startup Fast,startupfa.st,https://startupfa.st,Launchpad,74,50,-24,dofollow,free,no,2026-11-26
+89,MaxieBestOf,maxibestof.one,https://maxibestof.one/submit,General Directory,55,50,-5,dofollow,free,no,2026-11-26
+90,SaaS Landing Page,saaslandingpage.com,https://saaslandingpage.com,Design Tools,54,49,-5,dofollow,free,no,2026-11-26
+91,Foundr,foundr.ai,https://foundr.ai,General Directory,41,48,7,dofollow,free,no,2026-11-26
+92,OpenHunts,openhunts.com,https://openhunts.com,Launchpad,74,47,-27,dofollow,free,yes,2026-11-26
+93,Weboworld,weboworld.com,https://weboworld.com,General Directory,46,47,1,dofollow,free,no,2026-11-26
+94,Best of Web,bestofweb.site,https://www.bestofweb.site,General Directory,31,47,16,dofollow,free,no,2026-11-26
+95,Makerthrive,makerthrive.com,https://makerthrive.com,Community,43,46,3,dofollow,free,yes,2026-11-26
+96,Acedirectory,acedirectory.org,https://acedirectory.org,General Directory,34,46,12,dofollow,free,no,2026-11-26
+97,Similar Site Search,similarsitesearch.com,http://similarsitesearch.com/webmaster,General Directory,50,44,-6,dofollow,free,no,2026-11-26
+98,Snap Munk,startups.snapmunk.com,https://startups.snapmunk.com,Tech / Startups,50,44,-6,dofollow,free,no,2026-11-26
+99,Web World Index,webworldindex.com,https://webworldindex.com,General Directory,31,43,12,dofollow,free,no,2026-11-26
+100,All Mac Apps,allmacapps.com,https://allmacapps.com,Software Discovery,19,43,24,dofollow,free,no,2026-11-26
+101,Launch Vault,launchvault.dev,https://www.launchvault.dev,Launchpad,65,42,-23,dofollow,free,yes,2026-11-26
+102,Built At Lightspeed,builtatlightspeed.com,https://www.builtatlightspeed.com,Design Tools,57,42,-15,dofollow,free,no,2026-11-26
+103,Featuredtool,featuredtool.com,https://featuredtool.com,Software Discovery,41,42,1,dofollow,free,no,2026-11-26
+104,EZ WEB Directory,ezwebdirectory.com,https://ezwebdirectory.com,General Directory,48,41,-7,dofollow,free,no,2026-11-26
+105,Prolinkdirectory,prolinkdirectory.com,https://prolinkdirectory.com,General Directory,35,41,6,dofollow,free,no,2026-11-26
+106,AllYourTech,allyourtech.ai,https://allyourtech.ai,AI Tools,32,41,9,dofollow,free,no,2026-11-26
+107,Supertools,supertools.therundown.ai,https://supertools.therundown.ai,AI Tools,72,40,-32,dofollow,free,no,2026-11-26
+108,Opensourcealternative,opensourcealternative.to,https://opensourcealternative.to,Open Source,48,40,-8,dofollow,free,no,2026-11-26
+109,9Sites.net,9sites.net,https://www.9sites.net/addurl.php,General Directory,34,40,6,dofollow,free,no,2026-11-26
+110,Nicklaunches,nicklaunches.com,https://nicklaunches.com,Launchpad,77,39,-38,dofollow,free,yes,2026-11-26
+111,Venture Radar,ventureradar.com,https://www.ventureradar.com/database,Tech / Startups,54,39,-15,dofollow,free,no,2026-11-26
+112,Business Software,business-software.com,https://business-software.com,Software Reviews,50,39,-11,dofollow,free,no,2026-11-26
+113,Hive Index,thehiveindex.com,https://thehiveindex.com/submit,Community,50,39,-11,dofollow,free,no,2026-11-26
+114,SaaSpo,saaspo.com,https://saaspo.com,Design Tools,56,38,-18,dofollow,free,no,2026-11-26
+115,Productivity Directory,productivity.directory,https://productivity.directory,General Directory,42,38,-4,dofollow,free,no,2026-11-26
+116,InstantLaun.ch,instantlaun.ch,https://instantlaun.ch,Launchpad,20,38,18,dofollow,free,no,2026-11-26
+117,FastLaunch,fastlaunch.io,https://fastlaunch.io,Launchpad,49,37,-12,dofollow,free,no,2026-11-26
+118,Nocode Devs,nocodedevs.com,https://www.nocodedevs.com/browse-the-directory,General Directory,49,37,-12,dofollow,free,no,2026-11-26
+119,Next Big Product,nextbigproduct.com,https://nextbigproduct.com,Launchpad,47,37,-10,dofollow,free,no,2026-11-26
+120,Family Friendly Sites,familyfriendlysites.com,https://familyfriendlysites.com,General Directory,43,37,-6,dofollow,free,no,2026-11-26
+121,Antdirectory,antdirectory.com,https://antdirectory.com,General Directory,36,37,1,dofollow,free,no,2026-11-26
+122,Directory-Free,directory-free.com,https://www.directory-free.com,General Directory,31,37,6,dofollow,free,no,2026-11-26
+123,Affiliate Watch,affiliate.watch,https://affiliate.watch,General Directory,53,36,-17,dofollow,free,no,2026-11-26
+124,Secret Search Engine Labs,secretsearchenginelabs.com,http://www.secretsearchenginelabs.com,General Directory,41,36,-5,dofollow,free,no,2026-11-26
+125,247Webdirectory,247webdirectory.com,https://247webdirectory.com,General Directory,26,36,10,dofollow,free,no,2026-11-26
+126,Promotehour,promotehour.com,https://promotehour.com,Launchpad,18,36,18,dofollow,free,no,2026-11-26
+127,DevHub,devhub.best,https://devhub.best,Developer Tools,56,35,-21,dofollow,free,yes,2026-11-26
+128,Startups.watch,startups.watch,https://startups.watch,Tech / Startups,42,35,-7,dofollow,free,no,2026-11-26
+129,Spectacle,spectacle.is,https://spectacle.is/submit,General Directory,30,35,5,dofollow,free,no,2026-11-26
+130,Storefront Design,storefront.design,https://www.storefront.design,Design Tools,26,35,9,dofollow,free,no,2026-11-26
+131,Inlinkswetrust,inlinkswetrust.com,https://inlinkswetrust.com,General Directory,22,35,13,dofollow,free,no,2026-11-26
+132,Appa List,appalist.com,https://appalist.com,Software Discovery,57,34,-23,dofollow,free,no,2026-11-26
+133,Best Ai,best-ai.org,https://best-ai.org,AI Tools,47,34,-13,dofollow,free,no,2026-11-26
+134,Look AI Tools,lookaitools.com,https://lookaitools.com,AI Tools,38,34,-4,dofollow,free,no,2026-11-26
+135,The AI Navigator,theainavigator.com,https://www.theainavigator.com/submit-an-ai-tool,AI Tools,32,34,2,dofollow,free,no,2026-11-26
+136,Launch Llama Tools,tools.launchllama.co,https://tools.launchllama.co,Launchpad,74,33,-41,dofollow,free,no,2026-11-26
+137,SaaSFame,saasfame.com,https://saasfame.com,SaaS Tools,72,33,-39,dofollow,free,yes,2026-11-26
+138,ShinyLaunch,shinylaunch.com,https://shinylaunch.com,Launchpad,63,33,-30,dofollow,free,no,2026-11-26
+139,Dark,dark.design,https://www.dark.design,Design Tools,45,33,-12,dofollow,free,no,2026-11-26
+140,ToolsForHumans.ai,toolsforhumans.ai,https://toolsforhumans.ai,AI Tools,44,33,-11,dofollow,free,no,2026-11-26
+141,TEXTIFY,textify.ai,https://textify.ai/directory,AI Tools,39,33,-6,dofollow,free,no,2026-11-26
+142,Aigcsoft,aigcsoft.site,https://aigcsoft.site,AI Tools,30,33,3,dofollow,free,no,2026-11-26
+143,IndieHackerStacks,indiehackerstacks.com,https://indiehackerstacks.com,Tech / Startups,26,33,7,dofollow,free,yes,2026-11-26
+144,Link Centre,secure.linkcentre.com,https://secure.linkcentre.com,General Directory,71,32,-39,dofollow,free,no,2026-11-26
+145,NoCodeList,nocodelist.co,https://nocodelist.co,Developer Tools,37,32,-5,dofollow,free,no,2026-11-26
+146,Websurl,websurl.com,https://www.websurl.com,General Directory,36,32,-4,dofollow,free,no,2026-11-26
+147,Techboard,techboard.com.au,https://techboard.com.au,Tech / Startups,35,32,-3,dofollow,free,no,2026-11-26
+148,BuiltByMe,builtbyme.com,https://builtbyme.com,Tech / Startups,31,32,1,dofollow,free,no,2026-11-26
+149,VerifiedDR,verifieddr.com,https://verifieddr.com,General Directory,71,31,-40,dofollow,free,yes,2026-11-26
+150,Activdirectory,activdirectory.net,https://activdirectory.net,General Directory,39,31,-8,dofollow,free,no,2026-11-26
+151,ANYFP,anyfp.com,https://anyfp.com,General Directory,30,31,1,dofollow,free,no,2026-11-26
+152,YourFirstApp,yourfirst.app,https://yourfirst.app,Launchpad,26,31,5,dofollow,free,no,2026-11-26
+153,Apps and Websites,appsandwebsites.com,https://appsandwebsites.com,Software Discovery,14,31,17,dofollow,free,no,2026-11-26
+154,Huzzler,huzzler.so,https://huzzler.so,Tech / Startups,72,30,-42,dofollow,free,yes,2026-11-26
+155,SaaSGrow,saasgrow.app,https://saasgrow.app,Launchpad,65,30,-35,dofollow,free,no,2026-11-26
+156,DodoDirectory,dododirectory.com,https://dododirectory.com,Software Discovery,64,30,-34,dofollow,free,no,2026-11-26
+157,Inspiration gallery for startups,startupinspire.com,http://startupinspire.com/startups,General Directory,60,30,-30,dofollow,free,no,2026-11-26
+158,AI X Collection,aixcollection.com,https://aixcollection.com,AI Tools,58,30,-28,dofollow,free,no,2026-11-26
+159,Ainav,ainav.cn,https://www.ainav.cn,AI Tools,55,30,-25,dofollow,free,no,2026-11-26
+160,Power Up Tools,poweruptools.com,https://poweruptools.com,AI Tools,51,30,-21,dofollow,free,no,2026-11-26
+161,SubmitHunt,submithunt.com,https://submithunt.com,Launchpad,48,30,-18,dofollow,free,yes,2026-11-26
+162,Addgoodsites,addgoodsites.com,https://addgoodsites.com,General Directory,36,30,-6,dofollow,free,no,2026-11-26
+163,Online AI Tools Directory,tools-ai.online,https://www.tools-ai.online,AI Tools,25,30,5,dofollow,free,no,2026-11-26
+164,ProductHubX,producthubx.com,https://producthubx.com,General Directory,23,30,7,dofollow,free,no,2026-11-26
+165,Addyoursitefreesubmit,addyoursitefreesubmit.com,https://addyoursitefreesubmit.com,General Directory,20,30,10,dofollow,free,no,2026-11-26
+166,TinyHunt,tinyhunt.dev,https://tinyhunt.dev,Launchpad,57,29,-28,dofollow,free,no,2026-11-26
+167,Macmenubar,macmenubar.com,https://macmenubar.com,Software Discovery,39,29,-10,dofollow,free,no,2026-11-26
+168,All GPTs,allgpts.co,https://allgpts.co,AI Tools,37,29,-8,dofollow,free,no,2026-11-26
+169,Boilerplate Hub,boilerplatehub.com,https://boilerplatehub.com,Developer Tools,36,29,-7,dofollow,free,no,2026-11-26
+170,First 100 Users,first100users.com,https://www.first100users.com/submit,General Directory,25,29,4,dofollow,free,no,2026-11-26
+171,MaRS DD,app.marsdd.com,https://app.marsdd.com/companies,General Directory,75,28,-47,dofollow,free,no,2026-11-26
+172,SaaSBison,saasbison.com,https://saasbison.com,Software Discovery,62,28,-34,dofollow,free,no,2026-11-26
+173,PublicAPIs.dev,publicapis.dev,https://publicapis.dev,Developer Tools,47,28,-19,dofollow,free,no,2026-11-26
+174,Tailkits.com,tailkits.com,https://tailkits.com,Design Tools,44,28,-16,dofollow,free,no,2026-11-26
+175,Dark Mode Design,darkmodedesign.com,https://www.darkmodedesign.com,Design Tools,41,28,-13,dofollow,free,no,2026-11-26
+176,Uiuxdeck,uiuxdeck.com,https://uiuxdeck.com,Design Tools,32,28,-4,dofollow,free,no,2026-11-26
+177,Insanely cool tools,insanelycooltools.com,https://www.insanelycooltools.com,Software Discovery,26,28,2,dofollow,free,no,2026-11-26
+178,The Hack Stack,thehackstack.com,https://thehackstack.com,General Directory,26,28,2,dofollow,free,no,2026-11-26
+179,AiToolHub,aitoolhub.co,https://aitoolhub.co,AI Tools,24,28,4,dofollow,free,no,2026-11-26
+180,Design spells,designspells.com,https://www.designspells.com,Design Tools,47,27,-20,dofollow,free,no,2026-11-26
+181,Indie Goodies,indiegoodies.com,https://indiegoodies.com,Community,37,27,-10,dofollow,free,no,2026-11-26
+182,PoweredbyAI,poweredbyai.app,https://poweredbyai.app/submit-tool,AI Tools,37,27,-10,dofollow,free,no,2026-11-26
+183,600 tools,600.tools,https://600.tools,General Directory,28,27,-1,dofollow,free,no,2026-11-26
+184,Addfreewebdirectory,addfreewebdirectory.com,https://addfreewebdirectory.com,General Directory,28,27,-1,dofollow,free,no,2026-11-26
+185,neeed.directory,neeed.directory,https://neeed.directory,Launchpad,75,26,-49,dofollow,free,yes,2026-11-26
+186,SumoDir,sumodir.com,https://sumodir.com,Software Discovery,62,26,-36,dofollow,free,no,2026-11-26
+187,Scout Forge,scoutforge.net,https://scoutforge.net,General Directory,53,26,-27,dofollow,free,no,2026-11-26
+188,That App Show,thatappshow.com,https://thatappshow.com,Software Discovery,52,26,-26,dofollow,free,no,2026-11-26
+189,Tools Ai,toolsaiapp.com,https://toolsaiapp.com,AI Tools,43,26,-17,dofollow,free,no,2026-11-26
+190,SaaS Hub Directory,saashubdirectory.com,https://saashubdirectory.com,Software Discovery,39,26,-13,dofollow,free,no,2026-11-26
+191,Reviano,reviano.com,https://reviano.com,Software Reviews,29,26,-3,dofollow,free,no,2026-11-26
+192,Dead Simple Sites,deadsimplesites.com,https://deadsimplesites.com,Design Tools,45,25,-20,dofollow,free,no,2026-11-26
+193,AiToolex,aitoolex.com,https://aitoolex.com,AI Tools,26,25,-1,dofollow,free,no,2026-11-26
+194,SaaS Directory,saasdirectory.com,https://saasdirectory.com,SaaS Tools,26,25,-1,dofollow,free,no,2026-11-26
+195,ListYourTool,listyourtool.com,https://www.listyourtool.com,Software Discovery,17,25,8,dofollow,free,no,2026-11-26
+196,We Like Tools,weliketools.com,https://weliketools.com,Software Discovery,57,24,-33,dofollow,free,no,2026-11-26
+197,EuroAlternative,euroalternative.co,https://euroalternative.co,Software Discovery,24,24,0,dofollow,free,no,2026-11-26
+198,Saas Css,saascss.com,https://saascss.com/submit,Design Tools,10,24,14,dofollow,free,no,2026-11-26
+199,Confetti SaaS,confettisaas.com,https://confettisaas.com,SaaS Tools,53,23,-30,dofollow,free,no,2026-11-26
+200,Dan Recommends,danrecommends.com,https://www.danrecommends.com,General Directory,25,23,-2,dofollow,free,no,2026-11-26
+201,Appsy Tools,appsytools.com,https://appsytools.com,Software Discovery,51,22,-29,dofollow,free,no,2026-11-26
+202,LaunchitX,launchitx.com,https://launchitx.com,Launchpad,51,22,-29,dofollow,free,no,2026-11-26
+203,AI Library,library.phygital.plus,https://library.phygital.plus/tool-submission,AI Tools,48,22,-26,dofollow,free,no,2026-11-26
+204,Deck Gallery,deck.gallery,https://www.deck.gallery,Design Tools,35,22,-13,dofollow,free,no,2026-11-26
+205,GramBots,grambots.com,https://grambots.com,Software Discovery,30,22,-8,dofollow,free,no,2026-11-26
+206,Advancedseodirectory,advancedseodirectory.com,https://advancedseodirectory.com,General Directory,29,22,-7,dofollow,free,no,2026-11-26
+207,Sites Plus,sites-plus.com,https://sites-plus.com,General Directory,22,22,0,dofollow,free,no,2026-11-26
+208,Toolhunter,toolhunter.ai,https://www.toolhunter.ai,AI Tools,59,21,-38,dofollow,free,no,2026-11-26
+209,Makerlist.io,makerlist.io,https://makerlist.io,Tech / Startups,32,21,-11,dofollow,free,no,2026-11-26
+210,AI-Hunter.io,ai-hunter.io,https://ai-hunter.io,AI Tools,18,21,3,dofollow,free,no,2026-11-26
+211,AI Navbar,ainavbar.ai,https://ainavbar.ai,AI Tools,13,21,8,dofollow,free,no,2026-11-26
+212,Solver Tools,solvertools.com,https://solvertools.com,Software Discovery,51,20,-31,dofollow,free,no,2026-11-26
+213,Launch01,launch01.com,https://launch01.com,Launchpad,47,20,-27,dofollow,free,no,2026-11-26
+214,LLM Relevance,llmrelevance.com,https://llmrelevance.com,AI Tools,41,20,-21,dofollow,free,no,2026-11-26
+215,Toolfio,toolfio.com,https://toolfio.com,Software Discovery,63,19,-44,dofollow,free,no,2026-11-26
+216,Frameplate,frameplate.co,https://frameplate.co,Design Tools,51,19,-32,dofollow,free,no,2026-11-26
+217,Landing Pages,landingpage.fyi,https://www.landingpage.fyi,Design Tools,33,19,-14,dofollow,free,no,2026-11-26
+218,Rankfirms,rankfirms.com,https://www.rankfirms.com,General Directory,29,19,-10,dofollow,free,no,2026-11-26
+219,Ainavtool,ainavtool.com,https://ainavtool.com,AI Tools,26,19,-7,dofollow,free,no,2026-11-26
+220,Payonceapps,payonceapps.com,https://payonceapps.com,Software Discovery,19,19,0,dofollow,free,no,2026-11-26
+221,Cloud Findr,cloudfindr.co,https://cloudfindr.co,SaaS Tools,18,19,1,dofollow,free,no,2026-11-26
+222,Thesaasdirectory,thesaasdirectory.com,https://thesaasdirectory.com,SaaS Tools,15,19,4,dofollow,free,no,2026-11-26
+223,Software Bolt,softwarebolt.com,https://softwarebolt.com,Software Discovery,48,18,-30,dofollow,free,no,2026-11-26
+224,Worm,getworm.com,https://getworm.com/submit-startup,Tech / Startups,25,18,-7,dofollow,free,no,2026-11-26
+225,Lachief.io,lachief.io,https://lachief.io,General Directory,22,18,-4,dofollow,free,no,2026-11-26
+226,SaaS Field,saasfield.com,https://saasfield.com,Software Discovery,48,17,-31,dofollow,free,no,2026-11-26
+227,ki-suche.io,ki-suche.io,https://ki-suche.io,AI Tools,25,17,-8,dofollow,free,no,2026-11-26
+228,AI Toolz is,aitoolzs.com,https://aitoolzs.com,AI Tools,50,16,-34,dofollow,free,no,2026-11-26
+229,Aisofto,aisofto.com,https://aisofto.com,AI Tools,33,16,-17,dofollow,free,no,2026-11-26
+230,Tool Scout,toolscout.ai,https://toolscout.ai/submit,AI Tools,30,16,-14,dofollow,free,no,2026-11-26
+231,AI Launch Space,ailaunch.space,https://ailaunch.space,Launchpad,45,15,-30,dofollow,free,no,2026-11-26
+232,TinyLaunchpad,tinylaunchpad.com,https://tinylaunchpad.com,Launchpad,44,15,-29,dofollow,free,no,2026-11-26
+233,The Startup Project,startupproject.org,https://www.startupproject.org,Tech / Startups,27,15,-12,dofollow,free,no,2026-11-26
+234,Hunt for Tools,huntfortools.com,https://huntfortools.com,Software Discovery,50,14,-36,dofollow,free,no,2026-11-26
+235,A1,a1.gallery,https://a1.gallery,Design Tools,36,14,-22,dofollow,free,no,2026-11-26
+236,Addnewlink.Com,addnewlink.com.ar,https://addnewlink.com.ar,General Directory,32,14,-18,dofollow,free,no,2026-11-26
+237,Startups.fyi,startups.fyi,https://startups.fyi,Tech / Startups,32,14,-18,dofollow,free,no,2026-11-26
+238,Inspoweb,inspoweb.com,https://www.inspoweb.com,Design Tools,16,14,-2,dofollow,free,no,2026-11-26
+239,Product Wing,productwing.com,https://productwing.com,Software Discovery,60,13,-47,dofollow,free,no,2026-11-26
+240,Startup Vessel,startupvessel.com,https://startupvessel.com,Tech / Startups,49,13,-36,dofollow,free,no,2026-11-26
+241,Tool Journey,tooljourney.com,https://tooljourney.com,Software Discovery,46,13,-33,dofollow,free,no,2026-11-26
+242,Tools RobinGood,tools.robingood.com,https://tools.robingood.com,Software Discovery,31,13,-18,dofollow,free,no,2026-11-26
+243,CurlShip,curlship.com,https://curlship.com,SaaS Tools,56,12,-44,dofollow,free,no,2026-11-26
+244,Viberank,viberank.dev,https://viberank.dev,General Directory,53,12,-41,dofollow,free,yes,2026-11-26
+245,SaaS Wheel,saaswheel.com,https://saaswheel.com,Software Discovery,51,12,-39,dofollow,free,no,2026-11-26
+246,Product List Dir,productlistdir.com,https://productlistdir.com,Software Discovery,48,12,-36,dofollow,free,no,2026-11-26
+247,SaaS Roots,saasroots.com,https://saasroots.com,SaaS Tools,48,12,-36,dofollow,free,no,2026-11-26
+248,OSS Gallery,oss.gallery,https://oss.gallery,Open Source,32,12,-20,dofollow,free,no,2026-11-26
+249,Cartcraze,cartcraze.com,https://cartcraze.com/submit,Design Tools,31,12,-19,dofollow,free,no,2026-11-26
+250,Thenextaidirectory,thenextaidirectory.com,https://thenextaidirectory.com,AI Tools,20,12,-8,dofollow,free,no,2026-11-26
+251,aier.im,aier.im,https://aier.im,AI Tools,11,12,1,dofollow,free,no,2026-11-26
+252,aiwizard,aiwizard.ai,https://www.aiwizard.ai,AI Tools,44,11,-33,dofollow,free,no,2026-11-26
+253,Best Tool Vault,besttoolvault.com,https://besttoolvault.com,Software Discovery,53,10,-43,dofollow,free,no,2026-11-26
+254,SaaS Tools Dir,saastoolsdir.com,https://saastoolsdir.com,Software Discovery,46,10,-36,dofollow,free,no,2026-11-26
+255,Launchpad,launchpad.ms,https://launchpad.ms,Launchpad,28,10,-18,dofollow,free,yes,2026-11-26
+256,TrustViews,trustviews.io,https://trustviews.io,Software Reviews,17,10,-7,dofollow,free,no,2026-11-26
+257,AIDir Wiki,aidir.wiki,https://aidir.wiki,AI Tools,9,10,1,dofollow,free,no,2026-11-26
+258,Shipybara,shipybara.com,https://shipybara.com,Software Discovery,53,9,-44,dofollow,free,no,2026-11-26
+259,AlterBase,alterbase.co,https://alterbase.co,Software Discovery,50,9,-41,dofollow,free,yes,2026-11-26
+260,IndieHustles,indiehustles.com,https://indiehustles.com,Community,34,9,-25,dofollow,free,no,2026-11-26
+261,Gooddesign,gooddesign.tools,https://www.gooddesign.tools,Design Tools,26,9,-17,dofollow,free,no,2026-11-26
+262,sololaunches,sololaunches.com,https://sololaunches.com,Launchpad,22,9,-13,dofollow,free,yes,2026-11-26
+263,AIGC 160,aigc160.com,https://aigc160.com,AI Tools,51,8,-43,dofollow,free,no,2026-11-26
+264,My Start Tools,mystarttools.com,https://mystarttools.com,Software Discovery,48,8,-40,dofollow,free,no,2026-11-26
+265,Infrabase,infrabase.ai,https://infrabase.ai,AI Tools,31,8,-23,dofollow,free,no,2026-11-26
+266,PromptZone,promptzone.com,https://www.promptzone.com,Community,28,8,-20,dofollow,free,no,2026-11-26
+267,Earlylaunch,earlylaunch.online,https://www.earlylaunch.online,Launchpad,23,8,-15,dofollow,free,no,2026-11-26
+268,My Launch Stash,mylaunchstash.com,https://mylaunchstash.com,Software Discovery,56,7,-49,dofollow,free,no,2026-11-26
+269,Global Business Directory,globalbusinesslisting.org,https://www.globalbusinesslisting.org,General Directory,41,7,-34,dofollow,free,no,2026-11-26
+270,Ainave,ainave.com,https://ainave.com,AI Tools,31,7,-24,dofollow,free,no,2026-11-26
+271,Aisupersmart,aisupersmart.com,https://aisupersmart.com,AI Tools,27,7,-20,dofollow,free,no,2026-11-26
+272,Top10,top10.now,https://top10.now,Launchpad,19,7,-12,dofollow,free,no,2026-11-26
+273,Indie Products,indieproducts.io,https://www.indieproducts.io,Software Discovery,11,7,-4,dofollow,free,no,2026-11-26
+274,LaunchClash,launchclash.com,https://launchclash.com,Launchpad,56,6,-50,dofollow,free,no,2026-11-26
+275,Toshi List,toshilist.com,https://toshilist.com,Software Discovery,53,6,-47,dofollow,free,no,2026-11-26
+276,Beam Tools,beamtools.com,https://beamtools.com,Software Discovery,52,6,-46,dofollow,free,no,2026-11-26
+277,Latest AI Updates,latestaiupdates.com,https://latestaiupdates.com,AI Tools,43,6,-37,dofollow,free,no,2026-11-26
+278,The App Tools,theapptools.com,https://theapptools.com,AI Tools,43,6,-37,dofollow,free,no,2026-11-26
+279,Share Fast,sharefast.co,https://sharefast.co,General Directory,38,6,-32,dofollow,free,no,2026-11-26
+280,WhatTheAI,whattheai.tech,https://whattheai.tech,AI Tools,38,6,-32,dofollow,free,no,2026-11-26
+281,Mr. Free Tools,mrfreetools.com,https://mrfreetools.com,Software Discovery,29,6,-23,dofollow,free,no,2026-11-26
+282,List Your Idea,listyouridea.com,https://listyouridea.com,Launchpad,28,6,-22,dofollow,free,no,2026-11-26
+283,Aitoolsup,aitoolsup.com,https://aitoolsup.com,AI Tools,20,6,-14,dofollow,free,no,2026-11-26
+284,Future AGI Tools,futureagitools.com,https://www.futureagitools.com,AI Tools,7,6,-1,dofollow,free,no,2026-11-26
+285,Superaitools,superaitools.io,https://www.superaitools.io,AI Tools,6,6,0,dofollow,free,no,2026-11-26
+286,The AI Generation,theaigeneration.com,https://theaigeneration.com,AI Tools,6,6,0,dofollow,free,no,2026-11-26
+287,IndieTools,indietools.app,https://www.indietools.app,Software Discovery,53,5,-48,dofollow,free,no,2026-11-26
+288,Ash List,ashlist.com,https://ashlist.com,Software Discovery,48,5,-43,dofollow,free,no,2026-11-26
+289,Tools Under Radar,toolsunderradar.com,https://toolsunderradar.com,Software Discovery,43,5,-38,dofollow,free,no,2026-11-26
+290,SaaS Branch,saasbranch.com,https://saasbranch.com,SaaS Tools,37,5,-32,dofollow,free,no,2026-11-26
+291,theindiewall,theindiewall.net,https://theindiewall.net,Software Discovery,30,5,-25,dofollow,free,no,2026-11-26
+292,AI Depot,aidepot.co,https://aidepot.co,AI Tools,28,5,-23,dofollow,free,no,2026-11-26
+293,API List,apislist.com,https://apislist.com/api/add,Developer Tools,23,5,-18,dofollow,free,no,2026-11-26
+294,DesiFounder,desifounder.com,https://desifounder.com,General Directory,23,5,-18,dofollow,free,no,2026-11-26
+295,Productcool,productcool.com,https://productcool.com,Software Discovery,21,5,-16,dofollow,free,no,2026-11-26
+296,Startuptabs,startuptabs.com,https://startuptabs.com,Tech / Startups,17,5,-12,dofollow,free,no,2026-11-26
+297,Neede,neede.co,https://neede.co,Design Tools,13,5,-8,dofollow,free,no,2026-11-26
+298,Rank Anything,rankanything.online,https://www.rankanything.online,General Directory,13,5,-8,dofollow,free,no,2026-11-26
+299,Canopy Directory,canopydirectory.com,https://www.canopydirectory.com/suggest-tool,General Directory,10,5,-5,dofollow,free,no,2026-11-26
+300,AI of The Day,aioftheday.com,https://aioftheday.com/submit-a-tool,AI Tools,9,5,-4,dofollow,free,no,2026-11-26
+301,GrowthBoosters,growthboosters.com,https://www.growthboosters.com,Marketing Tools,4,5,1,dofollow,free,no,2026-11-26
+302,Launch Scroll,launchscroll.com,https://launchscroll.com,Launchpad,51,4,-47,dofollow,free,no,2026-11-26
+303,Top Trend Tools,toptrendtools.com,https://toptrendtools.com,Software Discovery,51,4,-47,dofollow,free,no,2026-11-26
+304,BotsFloor,botsfloor.com,https://botsfloor.com,AI Tools,49,4,-45,dofollow,free,no,2026-11-26
+305,Tiny Tool Hub,tinytoolhub.com,https://tinytoolhub.com,Software Discovery,48,4,-44,dofollow,free,no,2026-11-26
+306,Smart Kit Hub,smartkithub.com,https://smartkithub.com,Software Discovery,44,4,-40,dofollow,free,no,2026-11-26
+307,Tool Prism,toolprism.com,https://toolprism.com,AI Tools,44,4,-40,dofollow,free,no,2026-11-26
+308,The Key Tools,thekeytools.com,https://thekeytools.com,AI Tools,43,4,-39,dofollow,free,no,2026-11-26
+309,The Mega Tools,themegatools.com,https://themegatools.com,Software Discovery,42,4,-38,dofollow,free,no,2026-11-26
+310,Onemillionscreenshots,onemillionscreenshots.com,https://onemillionscreenshots.com,Design Tools,33,4,-29,dofollow,free,no,2026-11-26
+311,TheFastestWeb,thefastestweb.site,https://thefastestweb.site,General Directory,28,4,-24,dofollow,free,no,2026-11-26
+312,Novatools,novatools.cn,https://www.novatools.cn,AI Tools,24,4,-20,dofollow,free,no,2026-11-26
+313,LTD Hunt,ltdhunt.com,https://www.ltdhunt.com,Marketplace,14,4,-10,dofollow,free,no,2026-11-26
+314,AI Finder,ai-finder.net,https://ai-finder.net,AI Tools,12,4,-8,dofollow,free,no,2026-11-26
+315,Awesome Tools,awesometools.com,https://awesometools.com,Software Discovery,5,4,-1,dofollow,free,no,2026-11-26
+316,Tool Find Dir,toolfinddir.com,https://toolfinddir.com,AI Tools,49,3,-46,dofollow,free,no,2026-11-26
+317,Tool Cosmos,toolcosmos.com,https://toolcosmos.com,Software Discovery,46,3,-43,dofollow,free,no,2026-11-26
+318,Source Dir,sourcedir.com,https://sourcedir.com,Software Discovery,45,3,-42,dofollow,free,no,2026-11-26
+319,Tools List HQ,toolslisthq.com,https://toolslisthq.com,Software Discovery,45,3,-42,dofollow,free,no,2026-11-26
+320,Saascrawler,saascrawler.com,https://saascrawler.com,SaaS Tools,42,3,-39,dofollow,free,no,2026-11-26
+321,SaaS Avenue,saasavenue.com,https://saasavenue.com,SaaS Tools,40,3,-37,dofollow,free,no,2026-11-26
+322,Detectortools,detectortools.ai,https://detectortools.ai,AI Tools,39,3,-36,dofollow,free,no,2026-11-26
+323,SaaS Badge,saasbadge.com,https://saasbadge.com,SaaS Tools,38,3,-35,dofollow,free,no,2026-11-26
+324,Productlaunchify,productlaunchify.com,https://www.productlaunchify.com,Launchpad,37,3,-34,dofollow,free,no,2026-11-26
+325,Openlaunch,openlaunch.ai,https://openlaunch.ai,Launchpad,35,3,-32,dofollow,free,no,2026-11-26
+326,Aiagentslive,aiagentslive.com,https://aiagentslive.com,AI Tools,25,3,-22,dofollow,free,no,2026-11-26
+327,ProductLaunchpad,productlaunchpad.app,https://productlaunchpad.app,Launchpad,24,3,-21,dofollow,free,no,2026-11-26
+328,AI ToolBoard,aitoolboard.com,https://aitoolboard.com/submit-ai-tool,AI Tools,20,3,-17,dofollow,free,no,2026-11-26
+329,NextPedia,nextpedia.io,https://nextpedia.io,AI Tools,15,3,-12,dofollow,free,no,2026-11-26
+330,Toolkitly,toolkitly.com,https://www.toolkitly.com,AI Tools,14,3,-11,dofollow,free,no,2026-11-26
+331,Tool Signal,toolsignal.com,https://toolsignal.com,Software Discovery,46,2,-44,dofollow,free,no,2026-11-26
+332,Super AI Boom,superaiboom.com,https://superaiboom.com,AI Tools,44,2,-42,dofollow,free,no,2026-11-26
+333,ShipYardHQ,shipyardhq.dev,https://shipyardhq.dev,Launchpad,37,2,-35,dofollow,free,no,2026-11-26
+334,Tool Ignite,toolignite.com,https://toolignite.com,Software Discovery,35,2,-33,dofollow,free,no,2026-11-26
+335,AffordHunt,affordhunt.com,https://www.affordhunt.com,General Directory,31,2,-29,dofollow,free,no,2026-11-26
+336,startuups,startuups.com,https://startuups.com,Tech / Startups,28,2,-26,dofollow,free,no,2026-11-26
+337,ToolList.ai,toollist.ai,https://toollist.ai,AI Tools,27,2,-25,dofollow,free,no,2026-11-26
+338,Startup Europe,startupeurope.net,https://startupeurope.net,Tech / Startups,26,2,-24,dofollow,free,no,2026-11-26
+339,Featuredgpts,featuredgpts.com,https://www.featuredgpts.com,AI Tools,20,2,-18,dofollow,free,no,2026-11-26
+340,StartupTile,startuptile.com,https://startuptile.com,Launchpad,17,2,-15,dofollow,free,no,2026-11-26
+341,AI Awesome,aiawesome.com,https://www.aiawesome.com,AI Tools,14,2,-12,dofollow,free,no,2026-11-26
+342,NextGenTools,nextgentools.me,https://nextgentools.me,Software Discovery,14,2,-12,dofollow,free,no,2026-11-26
+343,Aicorner,aicorner.net,https://aicorner.net,AI Tools,12,2,-10,dofollow,free,no,2026-11-26
+344,Iforai,iforai.com,https://iforai.com,AI Tools,10,2,-8,dofollow,free,no,2026-11-26
+345,Microstartups,microstartups.co,https://www.microstartups.co,Tech / Startups,6,2,-4,dofollow,free,no,2026-11-26
+346,Bestai,bestai.fyi,https://www.bestai.fyi,AI Tools,5,2,-3,dofollow,free,no,2026-11-26
+347,Microsaasapps,microsaasapps.com,https://www.microsaasapps.com,SaaS Tools,5,2,-3,dofollow,free,no,2026-11-26
+348,Somethingforthat,somethingforthat.com,https://www.somethingforthat.com,Software Discovery,5,2,-3,dofollow,free,no,2026-11-26
+349,Agentsgathering,agentsgathering.ai,https://agentsgathering.ai,AI Tools,,2,,dofollow,free,no,2026-11-26
+350,Proofstories,proofstories.io,https://proofstories.io/directory,Launchpad,49,1,-48,dofollow,free,yes,2026-11-26
+351,Stack Directory,stackdirectory.com,https://stackdirectory.com,Software Discovery,47,1,-46,dofollow,free,no,2026-11-26
+352,The Core Tools,thecoretools.com,https://thecoretools.com,General Directory,42,1,-41,dofollow,free,no,2026-11-26
+353,App Networker,appnetworker.com,https://appnetworker.com,General Directory,41,1,-40,dofollow,free,no,2026-11-26
+354,Builders.to,builders.to,https://builders.to,Community,41,1,-40,dofollow,free,yes,2026-11-26
+355,PaveLaunch,pavelaunch.com,https://www.pavelaunch.com,Launchpad,35,1,-34,dofollow,free,no,2026-11-26
+356,openmakers,openmakers.io,https://openmakers.io,General Directory,12,1,-11,dofollow,free,no,2026-11-26
+357,Startup Roulette,startuproulette.com,https://startuproulette.com,Tech / Startups,10,1,-9,dofollow,free,no,2026-11-26
+358,The Ultimate ChatGPT Database,chataiapps.com,https://www.chataiapps.com,AI Tools,10,1,-9,dofollow,free,no,2026-11-26
+359,AI Stash,aistash.co,https://www.aistash.co,AI Tools,9,1,-8,dofollow,free,no,2026-11-26
+360,Sustainability Softwares,sustainabilitysoftwares.com,https://www.sustainabilitysoftwares.com,Software Discovery,7,1,-6,dofollow,free,no,2026-11-26
+361,App Hub List,apphublist.com,https://apphublist.com,Software Discovery,47,0,-47,dofollow,free,no,2026-11-26
+362,SaaS State,saasstate.com,https://saasstate.com,SaaS Tools,42,0,-42,dofollow,free,no,2026-11-26
+363,FF2050.AI,ff2050.com,https://ff2050.com,AI Tools,38,0,-38,dofollow,free,no,2026-11-26
+364,BusinessHunt,businesshunt.co,https://businesshunt.co,General Directory,37,0,-37,dofollow,free,no,2026-11-26
+365,SaaS Networker,saasnetworker.com,https://saasnetworker.com,SaaS Tools,37,0,-37,dofollow,free,no,2026-11-26
+366,SaaS Territory,saasterritory.com,https://saasterritory.com,SaaS Tools,35,0,-35,dofollow,free,no,2026-11-26
+367,Toolkit Index,toolkitindex.com,https://toolkitindex.com,Software Discovery,35,0,-35,dofollow,free,no,2026-11-26
+368,SaaS Scanner,saasscanner.com,https://saasscanner.com,SaaS Tools,34,0,-34,dofollow,free,no,2026-11-26
+369,Tool Dynamo,tooldynamo.com,https://tooldynamo.com,Software Discovery,34,0,-34,dofollow,free,no,2026-11-26
+370,Tool Parade,toolparade.com,https://toolparade.com,Software Discovery,34,0,-34,dofollow,free,no,2026-11-26
+371,Tool Networker,toolnetworker.com,https://toolnetworker.com,Software Discovery,33,0,-33,dofollow,free,no,2026-11-26
+372,Launchy.tools,launchy.tools,https://launchy.tools,Launchpad,31,0,-31,dofollow,free,no,2026-11-26
+373,Vibe Apps,vibeapps.dev,https://vibeapps.dev,Software Discovery,31,0,-31,dofollow,free,yes,2026-11-26
+374,Trendy Startups,trendystartups.com,https://trendystartups.com,Tech / Startups,30,0,-30,dofollow,free,no,2026-11-26
+375,MicroSaaS Directory,microsaas.directory,https://microsaas.directory,SaaS Tools,29,0,-29,dofollow,free,no,2026-11-26
+376,TemplateFame,templatefame.com,https://templatefame.com,Design Tools,25,0,-25,dofollow,free,no,2026-11-26
+377,Conversiongems,conversiongems.com,https://www.conversiongems.com,Marketing Tools,24,0,-24,dofollow,free,no,2026-11-26
+378,SaaS Surf,saassurf.com,https://saassurf.com,Software Discovery,24,0,-24,dofollow,free,no,2026-11-26
+379,AIArt.Tools,aiart.tools,https://aiart.tools,AI Tools,20,0,-20,dofollow,free,no,2026-11-26
+380,endors,endors.me,https://endors.me,General Directory,20,0,-20,dofollow,free,no,2026-11-26
+381,LaunchLog,launchlog.fun,https://launchlog.fun,Launchpad,19,0,-19,dofollow,free,no,2026-11-26
+382,IndieMap,indiemap.world,https://www.indiemap.world,General Directory,16,0,-16,dofollow,free,no,2026-11-26
+383,Indie Launchers,indielaunchers.com,https://www.indielaunchers.com,Launchpad,15,0,-15,dofollow,free,no,2026-11-26
+384,Mad Genius,madgenius.co,https://madgenius.co,AI Tools,15,0,-15,dofollow,free,no,2026-11-26
+385,NavGood,navgood.com,https://www.navgood.com,General Directory,14,0,-14,dofollow,free,no,2026-11-26
+386,BRO Directory,bro.directory,https://bro.directory,General Directory,13,0,-13,dofollow,free,no,2026-11-26
+387,Riseofmachine,riseofmachine.com,https://riseofmachine.com,AI Tools,13,0,-13,dofollow,free,no,2026-11-26
+388,GoodToolOnline,goodtool.online,https://goodtool.online,Software Discovery,12,0,-12,dofollow,free,no,2026-11-26
+389,Launch Vibe,launchvibe.app,https://www.launchvibe.app,Launchpad,12,0,-12,dofollow,free,yes,2026-11-26
+390,AI Finder Guru,aifinderguru.com,https://aifinderguru.com,AI Tools,11,0,-11,dofollow,free,no,2026-11-26
+391,Slocco,slocco.com,https://slocco.com,General Directory,10,0,-10,dofollow,free,no,2026-11-26
+392,AITACH,aitach.com,https://aitach.com,AI Tools,9,0,-9,dofollow,free,no,2026-11-26
+393,Nextsaashunt,nextsaashunt.com,https://www.nextsaashunt.com,Launchpad,9,0,-9,dofollow,free,no,2026-11-26
+394,OpenUpvote,openupvote.com,https://openupvote.com,Launchpad,9,0,-9,dofollow,free,no,2026-11-26
+395,SaaS Scout,saasscout.org,https://saasscout.org,Software Discovery,9,0,-9,dofollow,free,no,2026-11-26
+396,AI Toolz,aitoolz.com,https://aitoolz.com,AI Tools,8,0,-8,dofollow,free,no,2026-11-26
+397,Product Launch,productlaunch.com.br,https://productlaunch.com.br,Launchpad,8,0,-8,dofollow,free,no,2026-11-26
+398,Built Vibing,builtvibing.com,https://www.builtvibing.com,Launchpad,7,0,-7,dofollow,free,no,2026-11-26
+399,AI SaaS,ai-saas.org,https://ai-saas.org,AI Tools,6,0,-6,dofollow,free,no,2026-11-26
+400,Chromehunt,chromehunt.app,https://www.chromehunt.app,Software Discovery,6,0,-6,dofollow,free,no,2026-11-26
+401,Publicbuilders,publicbuilders.org,https://publicbuilders.org,Community,6,0,-6,dofollow,free,no,2026-11-26
+402,Launch.community,launch.community,https://launch.community,Launchpad,4,0,-4,dofollow,free,no,2026-11-26
+403,Launchradar Xyz,launchradar.xyz,https://www.launchradar.xyz,Launchpad,4,0,-4,dofollow,free,yes,2026-11-26
+404,Indie Hacker Projects,indiehackerprojects.com,https://indiehackerprojects.com,Software Discovery,3,0,-3,dofollow,free,no,2026-11-26
+405,launch-daddy,launch-daddy.com,https://launch-daddy.com,Launchpad,3,0,-3,dofollow,free,no,2026-11-26
+406,Oksaas,oksaas.co,https://www.oksaas.co,SaaS Tools,3,0,-3,dofollow,free,no,2026-11-26
+407,Aistack,aistack.to,https://aistack.to,AI Tools,2,0,-2,dofollow,free,no,2026-11-26
+408,Alternativeai,alternativeai.tools,https://alternativeai.tools,AI Tools,2,0,-2,dofollow,free,no,2026-11-26
+409,Indie Page,indie.page,https://indie.page,Tech / Startups,2,0,-2,dofollow,free,no,2026-11-26
+410,Thenextlaunch,thenextlaunch.net,https://www.thenextlaunch.net,Launchpad,2,0,-2,dofollow,free,no,2026-11-26
+411,Best SaaS Tools,bestsaastools.com,https://www.bestsaastools.com,SaaS Tools,,0,,dofollow,free,no,2026-11-26
+412,IndieHunt,indiehunt.com,https://indiehunt.com,Launchpad,,0,,dofollow,free,no,2026-11-26
+413,LaunchVibe,launchvibe.com,https://launchvibe.com,Launchpad,,0,,dofollow,free,no,2026-11-26
+414,NextGen Tools,nextgentools.io,https://nextgentools.io,AI Tools,,0,,dofollow,free,no,2026-11-26

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use these datasets in research, articles, or software, please cite this release."
+type: dataset
+title: "SaaS Launch Survival, Directory Authority (DR3 vs DR4), and Cloud TCO Open Datasets (2026)"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+url: "https://saascity.io"
+repository-code: "https://github.com/best-directories/saas-launch-datasets-2026"
+abstract: >-
+  Open CC-BY-4.0 CSV datasets published by SaaSCity covering 1,889 indie SaaS
+  launches from January to November 2026 (survival, HTTP/DNS failure codes,
+  hosting platform hints, TLD and DR cohorts), 1,667 submission directories with
+  Ahrefs DR3 vs DR4 benchmarks, a 2,801-domain directory link-health audit
+  (2,405 active, 217 dead, 179 zombie), 16 managed-vs-self-hosted cloud TCO
+  scenarios, and 2026 founder community, subreddit, and launch platform audits.
+authors:
+  - name: "SaaSCity Research"
+    website: "https://saascity.io"
+keywords:
+  - saas
+  - startup-mortality
+  - web-directories
+  - domain-rating
+  - seo
+  - cloud-tco
+  - open-data
+references:
+  - type: generic
+    title: "Best SaaS Directories (Ahrefs DR3 vs DR4 Directory Index)"
+    authors:
+      - name: "SaaSCity Research"
+    year: 2026
+    url: "https://saascity.io/best-saas-directories"
+  - type: article
+    title: "Indie SaaS Launch Survival Study: Top 1% vs Dead Startups (2026)"
+    authors:
+      - name: "SaaSCity Research"
+    year: 2026
+    url: "https://saascity.io/blog/saas-launch-survival-study-top-1-percent-vs-dead-startups"
+  - type: article
+    title: "Migrating from Vercel and Supabase to Self-Hosting: 4-Tier TCO Study"
+    authors:
+      - name: "SaaSCity Research"
+    year: 2026
+    url: "https://saascity.io/blog/migrating-from-vercel-supabase-to-self-hosting"

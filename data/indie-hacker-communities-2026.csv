@@ -1,0 +1,48 @@
+name,category,format,pricing,annual_cost_usd_est,status_2026_11_24,promo_rule,dr3,dr4_preview,dr4_delta,link_type,checked_on
+Indie Hackers,top_community,Forum,Free (IH+ $198/yr),198,active,Story with numbers; bare links ignored,82,80,-2,nofollow,2026-11-24
+X and #buildinpublic,top_community,Open network,Free,0,active,Share numbers; reply more than you broadcast,97,96,-1,nofollow,2026-11-24
+Reddit (r/SideProject and r/indiehackers),top_community,Subreddits,Free,0,active,Subreddit-specific: open in r/SideProject; conditional in r/indiehackers; banned in r/SaaS,95,95,0,nofollow,2026-11-24
+MicroConf Connect,top_community,Private community (Slack),$49/mo or $499/yr (providers/investors $299/mo or $2990/yr),499,active_reopened_2026_11_17,No pitching; help first and ask specific SaaS questions,65,55,-10,private,2026-11-24
+WIP,top_community,Daily ship log,$29/mo or $199/yr (no lifetime),199,active,Daily shipping updates are the core format,55,57,2,nofollow,2026-11-24
+Ramen Club,top_community,Slack + IRL,GBP 99/yr or GBP 299 lifetime ($99/yr or $299 outside UK),99,active,Help first in Slack; demo days for product showcases,55,37,-18,private,2026-11-24
+Hacker News (Show HN),top_community_launch_board,Forum,Free,0,active,Only as a tryable Show HN post; answer every comment,91,90,-1,nofollow,2026-11-24
+Product Hunt,top_community_launch_board,Launch board,Free,0,active,Launch day only; comment on other launches year-round,92,91,-1,nofollow,2026-11-24
+ShipFast Discord,top_community,Discord,$249 one-time (All-in plan; excluded from $199 Starter),249,active,Shipping and revenue updates welcomed among buyers,74,71,-3,private,2026-11-24
+DEV Community,free_room,Blogging community,Free,0,active,Technical write-ups and build logs,91,90,-1,nofollow,2026-11-24
+Hashnode,free_room,Blogging platform,Free,0,active,Developer posts on custom domain with built-in feed,83,85,2,nofollow,2026-11-24
+Lobsters,free_room,Forum (invite-only),Free,0,active,Strict technical link standards; invite required,76,72,-4,nofollow,2026-11-24
+Awesome Indie,free_room,Launch board + community,Free (Pro upgrades optional),0,active,Daily indie product launches,40,18,-22,nofollow,2026-11-24
+Starter Story,free_room,Case-study library,Free database; paid program,0,active,Case-study library rather than open discussion,76,77,1,nofollow,2026-11-24
+Hive Index: Indie Business,free_room,Community directory,Free,0,active,Directory of 51 indie business communities,50,39,-11,nofollow,2026-11-24
+Trends.vc Pro,paid_room,Research + community,Paid annual (typically $299/yr),299,active,Market research reports plus private founder community,53,49,-4,private,2026-11-24
+Lenny's Newsletter Slack,paid_room,Slack,$20/mo or $200/yr ($400/yr Insider),200,active,Paid Substack subscribers; product and growth discussion,80,75,-5,private,2026-11-24
+No Code Founders,paid_room,Newsletter + deals directory,Free newsletter; Pro $149 one-time,149,changed_newsletter_only_410_community,Old community page returns 410 Gone; newsletter and deals only,52,43,-9,nofollow,2026-11-24
+Women Make,niche_room,Own platform,Free,0,active,Women makers sharing launches and progress,34,37,3,nofollow,2026-11-24
+Indie Women,niche_room,Slack,Listed on Hive Index,,active,Accountability Slack for women founders,,,,private,2026-11-24
+LATAM Makers,niche_room,Discord,Listed on Hive Index,,active,Spanish-speaking makers in Latin America and Spain,,,,private,2026-11-24
+AIMidUs,niche_room,Slack,Listed on Hive Index,,active,Solo founders building with AI,,,,private,2026-11-24
+Pigeon Hack,niche_room,Slack,Listed on Hive Index,,active,Micro-preneurs growing audience first,,,,private,2026-11-24
+Micro SaaS HQ,niche_room,Circle,Listed on Hive Index,,active,Focused Circle room for micro-SaaS founders,,,,private,2026-11-24
+Early Stage Founders,niche_room,Discord,Listed on Hive Index,,active,Early-stage customer acquisition for SaaS and services,,,,private,2026-11-24
+indieFamily,niche_room,Discord,Listed on Hive Index,,active,Bootstrapped founders helping each other,,,,private,2026-11-24
+SoloFounders,niche_room,Discord,Listed on Hive Index,,active,Small founder Discord with weekly calls,,,,private,2026-11-24
+Peerlist Launchpad,launch_board,Launch board,Free (verified personal profile required),0,active,Weekly Monday launch cycle; no cold upvote spam,78,72,-6,nofollow,2026-11-24
+Uneed,launch_board,Launch board,Free (50+ day queue); $19.99 Fast-track; $39.99 Skip the line,0,active,Daily launches; free needs 20 upvotes for dofollow,77,59,-18,dofollow (20 upvotes or paid),2026-11-24
+Microlaunch,launch_board,Launch board,Free; Launch Pro $49 ($39 promo); Launch Plus $99 ($79 promo),0,active,30-day monthly leaderboard,65,47,-18,dofollow,2026-11-24
+DevHunt,launch_board,Launch board,Free (GitHub login; dev tools only),0,active,Developer tools only on weekly slots,71,68,-3,nofollow,2026-11-24
+Fazier,launch_board,Launch board,Free (badge/link-back) or paid tiers,0,active,Daily launches with weekly and monthly leaderboards,85,69,-16,dofollow (badge-gated free),2026-11-24
+Startup Fame,launch_board,Launch board,Free (badge-gated) or paid tiers,0,active,Free route requires site badge,84,73,-11,dofollow (badge-gated free),2026-11-24
+SaaSCity,launch_board,Launch board,Free Monday launch; paid plans skip queue,0,active,Weekly Monday launch and permanent listing page,71,24,-47,dofollow (free domain-verified; paid is nofollow),2026-11-24
+TinyLaunch,launch_board,Launch board,Free Standard; $39 Premium ($279 submission service discontinued),0,active_launch_board_service_discontinued,Free top-3 dofollow requires site badge; $39 Premium skips queue,75,53,-22,nofollow (top 3 + badge or paid),2026-11-24
+BetaList,launch_board,Launch board,Paid only (starts ~$39 up to $299 expedited; refund if rejected),39,active,Pre-launch or newly live startups; Agent API available,77,69,-8,dofollow,2026-11-24
+SideProjectors,launch_board,Launch board + marketplace,Free,0,active,Side project showcase and buy/sell marketplace,72,65,-7,dofollow,2026-11-24
+OpenHunts,launch_board,Launch board,Free,0,active,Smaller launch board with free listing,74,47,-27,dofollow,2026-11-24
+Launching Next,launch_board,Launch board,Free,0,active,Long-running startup index,57,40,-17,dofollow,2026-11-24
+LaunchIgniter,launch_board,Launch board,Free (badge-gated) or paid tiers,0,active,Free launch asks for a badge; dofollow for top 3 or paid,75,52,-23,nofollow (top 3 or paid),2026-11-24
+EarlyHunt,launch_board,Launch board,Free or paid tiers,0,active,Weekly launch board for early products,67,35,-32,dofollow,2026-11-24
+Indiehunt,launch_board,Launch board,Free or paid tiers,0,active,Weekly competition launch board for indie products,67,41,-26,dofollow,2026-11-24
+Small Bets,closed_or_changed,Recorded classes + emails,Closed to new members (no checkout),0,closed_to_new_members,Closed; existing members keep 54 recorded classes,,,,none,2026-11-24
+Makerlog,closed_or_changed,Daily ship log,Discontinued,0,closed_redirects_personal_blog,Domain redirects to an unrelated personal blog,,,,none,2026-11-24
+Indie Worldwide,closed_or_changed,Community,Merged into Ramen Club (April 2024),0,merged_into_ramen_club,Old domain points to Ramen Club,,,,none,2026-11-24
+Elpha,closed_or_changed,Community,Shut down (January 2025),0,closed_offline,Shut down in 2025,,,,none,2026-11-24
+Kernal,closed_or_changed,Idea community,Unreachable,0,unreachable_tls_error,kern.al returns TLS handshake error on 2026-11-24,,,,none,2026-11-24
