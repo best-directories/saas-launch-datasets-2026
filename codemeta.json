@@ -1,0 +1,61 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "SaaS Launch Survival, Directory Authority (DR3 vs DR4), and Cloud TCO Open Datasets (2026)",
+  "description": "Open CC-BY-4.0 CSV datasets published by SaaSCity covering 1,889 indie SaaS launches (survival, HTTP/DNS failure codes, hosting hints, TLD and DR cohorts), 1,667 submission directories with Ahrefs DR3 vs DR4 benchmarks, a 2,801-domain directory link-health audit, 16 managed-vs-self-hosted cloud TCO scenarios, and 2026 founder community and launch platform audits.",
+  "version": "1.0.0",
+  "datePublished": "2026-11-27",
+  "dateModified": "2026-11-27",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "codeRepository": "https://github.com/best-directories/saas-launch-datasets-2026",
+  "url": "https://saascity.io",
+  "sameAs": "https://saascity.io/best-saas-directories",
+  "issueTracker": "https://github.com/best-directories/saas-launch-datasets-2026/issues",
+  "readme": "https://github.com/best-directories/saas-launch-datasets-2026/blob/main/README.md",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SaaSCity Research",
+      "url": "https://saascity.io",
+      "email": "outreach@saascity.io"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Piotr",
+      "familyName": "Boroń",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SaaSCity",
+        "url": "https://saascity.io"
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "SaaSCity",
+    "url": "https://saascity.io"
+  },
+  "keywords": [
+    "saas",
+    "startup-mortality",
+    "web-directories",
+    "domain-rating",
+    "ahrefs-dr4",
+    "seo",
+    "cloud-tco",
+    "open-data",
+    "frictionless-data"
+  ],
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Indie SaaS Launch Survival Study: Top 1% vs Dead Startups (2026)",
+      "url": "https://saascity.io/blog/saas-launch-survival-study-top-1-percent-vs-dead-startups"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Best SaaS Directories (Ahrefs DR3 vs DR4 Directory Index)",
+      "url": "https://saascity.io/best-saas-directories"
+    }
+  ]
+}
